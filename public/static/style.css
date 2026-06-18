@@ -1,1 +1,69 @@
-h1 { font-family: Arial, Helvetica, sans-serif; }
+/* Sovereign Founder Canon Hub — custom prose styles for markdown render */
+/* Tailwind handles layout/components via CDN; this file styles the rendered markdown body (#md-body) */
+
+.prose-canon { color: #cbd5e1; font-size: 0.95rem; line-height: 1.75; }
+.prose-canon > *:first-child { margin-top: 0; }
+
+/* Headings */
+.prose-canon h1, .prose-canon h2, .prose-canon h3, .prose-canon h4 {
+  color: #fff; font-weight: 700; line-height: 1.25; scroll-margin-top: 90px;
+}
+.prose-canon h1 { font-size: 1.875rem; margin: 2.2rem 0 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid #1e293b; }
+.prose-canon h2 { font-size: 1.5rem; margin: 2rem 0 0.9rem; }
+.prose-canon h3 { font-size: 1.25rem; margin: 1.6rem 0 0.7rem; }
+.prose-canon h4 { font-size: 1.05rem; margin: 1.3rem 0 0.6rem; color: #e2e8f0; }
+.prose-canon h1::before { content: ""; display: block; height: 0; margin-top: -1.5rem; visibility: hidden; }
+
+/* Paragraphs & lists */
+.prose-canon p { margin: 0.9rem 0; }
+.prose-canon ul, .prose-canon ol { margin: 0.9rem 0; padding-left: 1.5rem; }
+.prose-canon li { margin: 0.35rem 0; }
+.prose-canon ul > li::marker { color: #818cf8; }
+.prose-canon ol > li::marker { color: #818cf8; font-weight: 600; }
+.prose-canon li::marker { color: #818cf8; }
+.prose-canon ul ul, .prose-canon ol ol, .prose-canon ul ol, .prose-canon ol ul { margin: 0.3rem 0; }
+
+/* Task list checkboxes */
+.prose-canon input[type="checkbox"] { margin-right: 0.4rem; accent-color: #6366f1; transform: translateY(1px); }
+
+/* Links */
+.prose-canon a { color: #818cf8; text-decoration: none; border-bottom: 1px solid rgba(129,140,248,0.3); transition: all 0.15s; }
+.prose-canon a:hover { color: #a5b4fc; border-bottom-color: #a5b4fc; }
+
+/* Emphasis */
+.prose-canon strong { color: #f1f5f9; font-weight: 700; }
+.prose-canon em { color: #e2e8f0; }
+
+/* Code */
+.prose-canon code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em;
+  background: #0f172a; border: 1px solid #1e293b; padding: 0.1em 0.4em; border-radius: 5px;
+  color: #f0abfc; word-break: break-word;
+}
+.prose-canon pre {
+  background: #0b1120; border: 1px solid #1e293b; border-radius: 10px; padding: 1rem 1.2rem;
+  overflow-x: auto; margin: 1.2rem 0; font-size: 0.82rem; line-height: 1.6;
+}
+.prose-canon pre code { background: none; border: none; padding: 0; color: #e2e8f0; word-break: normal; }
+
+/* Blockquote */
+.prose-canon blockquote {
+  margin: 1.2rem 0; padding: 0.8rem 1.2rem; border-left: 3px solid #6366f1;
+  background: rgba(99,102,241,0.08); border-radius: 0 8px 8px 0; color: #c7d2fe;
+}
+.prose-canon blockquote p { margin: 0.4rem 0; }
+.prose-canon blockquote strong { color: #fff; }
+
+/* Tables */
+.prose-canon table { width: 100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.85rem; display: block; overflow-x: auto; }
+.prose-canon thead { background: #1e293b; }
+.prose-canon th { color: #f1f5f9; font-weight: 600; text-align: left; padding: 0.6rem 0.9rem; border: 1px solid #334155; white-space: nowrap; }
+.prose-canon td { padding: 0.55rem 0.9rem; border: 1px solid #1e293b; vertical-align: top; }
+.prose-canon tbody tr:nth-child(even) { background: rgba(15,23,42,0.4); }
+.prose-canon tbody tr:hover { background: rgba(99,102,241,0.08); }
+
+/* Horizontal rule */
+.prose-canon hr { border: none; border-top: 1px solid #1e293b; margin: 2rem 0; }
+
+/* Inline code in headings — keep subtle */
+.prose-canon h1 code, .prose-canon h2 code, .prose-canon h3 code { font-size: 0.8em; }
