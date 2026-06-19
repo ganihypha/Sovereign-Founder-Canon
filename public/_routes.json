@@ -1,5 +1,5 @@
 {
   "version": 1,
   "include": ["/*"],
-  "exclude": ["/md/*", "/static/*"]
+  "exclude": ["/md/*", "/static/*", "/Sovereign-Founder.Skill.md", "/*.md"]
 }

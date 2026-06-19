@@ -8,12 +8,13 @@
 
 | Atribut | Nilai |
 |---|---|
-| **Tanggal update** | 2026-06-18 |
-| **Fase startup** | Fase 0 — Canon & Arsitektur (pre-MVP) |
-| **Health** | 🟢 Fondasi solid — Canon frozen, stack dikunci, tim agen terdefinisi |
-| **Blocker** | Tidak ada — siap masuk Fase 1 (Idea/Validasi) |
-| **Sprint aktif** | Sprint 0 — Penulisan Canon & setup repo (lihat [08-SPRINT.md](./08-SPRINT.md)) |
+| **Tanggal update** | 2026-06-19 |
+| **Fase startup** | Fase 0 — Canon & Arsitektur (pre-MVP); Batch 2 selesai |
+| **Health** | 🟢 Fondasi + Operasional solid — Batch 1+2 frozen, skill doctrine siap |
+| **Blocker** | Tidak ada — siap masuk Fase 1 (Idea/Validasi) + deploy Canon Hub |
+| **Sprint aktif** | Sprint 0→1 — Batch 2 docs + skill.md + deploy CF + push GitHub (lihat [08-SPRINT.md](./08-SPRINT.md)) |
 | **Akun LLM** | (isi: free/plus/pro via `gsk me`) → mode hemat aktif |
+| **Canon Hub** | Build + deploy ke Cloudflare Pages (BYOK) — skill sovereign-cf-byok-deploy |
 
 ---
 
@@ -26,6 +27,8 @@
 - ✅ Canon Docs SSOT-first ditulis (15 dokumen) — index di [00-SSOT.md](./00-SSOT.md)
 - ✅ Arsitektur data & alur agen digambar — [04-ARCHITECTURE.md](./04-ARCHITECTURE.md)
 - ✅ Workflow founder + 4 fase playbook di-remap — [09-PLAYBOOK.md](./09-PLAYBOOK.md), [11-FOUNDERS-COMPASS.md](./11-FOUNDERS-COMPASS.md)
+- ✅ **Batch 2 — Operasional selesai (2026-06-19):** RUNBOOKS per-fase (15), API-SPEC endpoint agen (16), PROMPT-TEMPLATES 16 role siap-pakai (17)
+- ✅ Sovereign-Founder.Skill.md — doctrine skill master (system prompt GLM 5.2 / sovereign-Founder) tersedia
 
 ---
 

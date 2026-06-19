@@ -19,6 +19,9 @@ const CANON_DOCS = [
   { num: '12', slug: '12-FEATURES', title: 'FEATURES · Daftar Fitur MoSCoW', layer: 'Produk', desc: 'Must/Should/Could/Won’t + fase rilis', icon: 'fa-cubes', tone: 'green' },
   { num: '13', slug: '13-ZERO-TRUST', title: 'ZERO-TRUST · Keamanan Agen', layer: 'Keamanan', desc: 'Never trust, always verify — framework agen otonom', icon: 'fa-shield-halved', tone: 'red' },
   { num: '14', slug: '14-GLOSSARY', title: 'GLOSSARY · Glosarium Istilah', layer: 'Bahasa', desc: 'Istilah teknis & singkatan A→Z', icon: 'fa-spell-check', tone: 'blue' },
+  { num: '15', slug: '15-RUNBOOKS', title: 'RUNBOOKS · Panduan Operasional', layer: 'Operasional', desc: 'Runbook step-by-step per fase (Idea→MVP→Launch→Scale) + DoD', icon: 'fa-list-ol', tone: 'pink' },
+  { num: '16', slug: '16-API-SPEC', title: 'API-SPEC · Endpoint AaaS', layer: 'Operasional', desc: 'Kontrak REST: auth, task, webhook, error code, rate limit', icon: 'fa-plug-circle-bolt', tone: 'yellow' },
+  { num: '17', slug: '17-PROMPT-TEMPLATES', title: 'PROMPT-TEMPLATES · 16 Role', layer: 'Operasional', desc: 'System prompt siap-pakai per role (Co-Founder→C-Suite→Hermes)', icon: 'fa-message', tone: 'purple' },
 ]
 
 const TONES: Record<string, string> = {
@@ -37,6 +40,9 @@ const TONES: Record<string, string> = {
   green: 'from-green-500 to-green-700',
   red: 'from-red-500 to-red-700',
   blue: 'from-blue-500 to-blue-700',
+  pink: 'from-pink-500 to-pink-700',
+  yellow: 'from-yellow-500 to-yellow-600',
+  purple: 'from-purple-500 to-purple-700',
 }
 
 const app = new Hono()

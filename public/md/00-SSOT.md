@@ -48,6 +48,9 @@ Setiap dokumen = **satu lapisan keputusan**. Baca berurutan untuk onboarding; lo
 | 12 | [FEATURES](./12-FEATURES.md) | Produk | Fitur apa yang wajib vs nice-to-have? | ✅ |
 | 13 | [ZERO-TRUST](./13-ZERO-TRUST.md) | Keamanan | Bagaimana amankan agen otonom? | ✅ |
 | 14 | [GLOSSARY](./14-GLOSSARY.md) | Bahasa | Istilah teknis & singkatan | ✅ |
+| 15 | [RUNBOOKS](./15-RUNBOOKS.md) | Operasional | Apa langkah operasional tiap fase? | ✅ Batch 2 |
+| 16 | [API-SPEC](./16-API-SPEC.md) | Operasional | API apa yang diekspos & kontrak agen? | ✅ Batch 2 |
+| 17 | [PROMPT-TEMPLATES](./17-PROMPT-TEMPLATES.md) | Operasional | Template prompt siap-pakai per role? | ✅ Batch 2 |
 
 ---
 
@@ -176,7 +179,7 @@ Sumber paling kritis untuk arsitektur ini:
 | Batch | Cakupan | Status |
 |---|---|---|
 | Batch 1 — Fondasi | SSOT, PING, PRD, DESIGN, ARCH, STACK, TEAM, TODO, SPRINT, PLAYBOOK, REFERENCES, COMPASS, FEATURES, ZERO-TRUST, GLOSSARY | ✅ Selesai |
-| Batch 2 — Operasional | Runbooks per-fase, API spec agen, template prompt per role | ⏳ Berikutnya |
+| Batch 2 — Operasional | RUNBOOKS (15), API-SPEC (16), PROMPT-TEMPLATES (17) | ✅ Selesai 2026-06-19 |
 | Batch 3 — Skala | Metrik AaaS, playbook onboarding klien, runbook insiden | ⏳ Masa depan |
 
 ---
