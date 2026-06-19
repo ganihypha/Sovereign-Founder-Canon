@@ -14,6 +14,7 @@
 - **Latest deployment:** https://b595d1a2.sovereign-founder-canon.pages.dev
 - **Skill.md (doctrine):** https://sovereign-founder-canon.pages.dev/Sovereign-Founder.Skill.md
 - **Health:** https://sovereign-founder-canon.pages.dev/api/health
+- **GitHub (this repo):** https://github.com/ganihypha/Sovereign-Founder-Canon
 - **GitHub referensi:** https://github.com/Elfares24/Anthropic-Canon · https://github.com/Elfares24/Cloudflare
 
 ## Canon Docs (18 dokumen — Batch 1 + Batch 2)
